@@ -1,0 +1,4 @@
+exception_id,is_anomaly,anomaly_type,anomaly_severity,anomaly_explanation
+EXC-0003,True,DATA_LEAK_RISK,CRITICAL,Requester requested root read privileges to active HR systems from offsite network segment without justification
+EXC-0007,False,,,
+EXC-0014,True,CREDENTIAL_SHARING_HAZARD,HIGH,Shared developer credential used to sign this waiver request from John Doe.
